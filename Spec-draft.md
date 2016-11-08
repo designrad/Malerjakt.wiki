@@ -1,9 +1,11 @@
-* ### Development language: React Native
-* ### Code commenting: in English
-* ### Platform: web app, iOS, Android
-* ### Development environment: github.com/niklasbackman/malerjakt
-* ### App name: Målerjakt
-* ### App language: 2, Norwegian and English
+# Spec draft for the app
+
+* Development language: React Native
+* Code commenting: in English
+* Platform: web app, iOS, Android
+* Development environment: github.com/niklasbackman/malerjakt
+* App name: Målerjakt
+* App language: 2, Norwegian and English
 
 Clickable prototype:
 
