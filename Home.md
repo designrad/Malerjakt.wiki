@@ -1,30 +1,30 @@
-Welcome to the Målerjakt wiki!
+# Welcome to the Målerjakt wiki!
 
-Development language: React Native
-Code commenting: in English
-Platform: web app, iOS, Android
-Development environment: github.com/niklasbackman/malerjakt
-App name: Målerjakt
-App language: 2, Norwegian and English
+* Development language: React Native
+* Code commenting: in English
+* Platform: web app, iOS, Android
+* Development environment: github.com/niklasbackman/malerjakt
+* App name: Målerjakt
+* App language: 2, Norwegian and English
 
-Clickable prototype:
+* Clickable prototype:
 
-Home screen: image
-App icon:
-Camera: native UI
-Gallery: native UI
-History: image
-"My lamp": description and image
+* Home screen: image
+* App icon:
+* Camera: native UI
+* Gallery: native UI
+* History: image
+* "My lamp": description and image
 
 Notifications:
-  - no network
-  - no location
-  - no space on device
-  - can't reach database
-  - new version available
-  - new version installed
-  - period finished
-  - image missing geolocation
+*   - no network
+*   - no location
+*   - no space on device
+*   - can't reach database
+*   - new version available
+*   - new version installed
+*   - period finished
+*   - image missing geolocation
 
 Open Homescreen
 Read more page
