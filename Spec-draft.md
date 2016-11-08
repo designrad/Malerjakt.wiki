@@ -1,4 +1,4 @@
-# Spec draft for the app
+## Spec draft for the app
 
 * Development language: React Native
 * Code commenting: in English
@@ -7,16 +7,17 @@
 * App name: Målerjakt
 * App language: 2, Norwegian and English
 
-Clickable prototype:
+## Clickable prototype:
+URL here
 
-Home screen: image
-App icon:
-Camera: native UI
-Gallery: native UI
-History: image
-"My lamp": description and image
+* Home screen: image
+* App icon:
+* Camera: native UI
+* Gallery: native UI
+* History: image
+* "My lamp": description and image
 
-Notifications:
+## Notifications:
   - no network
   - no location
   - no space on device
@@ -59,17 +60,17 @@ Database Admin UI:
     - image link to file in img/
   - login/logout/forgot password
 
-Task 1:
+## Task 1:
 Take image and send to database
 
-Task 2:
+## Task 2:
 Select image from gallery and send to database
 
-Task 3:
+## Task 3:
 Read more about the project/species
 
-Task 4:
+## Task 4:
 View history/log page with image, date+time, geolocation
 
-Task 5:
+## Task 5:
 Subscribe to email list
