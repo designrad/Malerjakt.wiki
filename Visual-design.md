@@ -1,4 +1,4 @@
-![Index](https://www.dropbox.com/s/zqtnhvoiwfeqaim/index-en%403x.png?dl=0)
+![Index](https://github.com/designrad/Malerjakt/blob/master/visual-design/index-en%403x.png)
 ![Learn more](https://www.dropbox.com/s/vgutjsv20hguagn/learn-more%403x.png?dl=0)
 ![Log](https://www.dropbox.com/s/4lwrysph03oomne/log%403x.png?dl=0)
 ![Add location](https://www.dropbox.com/s/x6lh005uiy89ij7/add-location%403x.png?dl=0)
